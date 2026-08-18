@@ -1,4 +1,4 @@
-# Elden Mod Manager
+## Elden Mod Manager
 
 ![Screenshot: main application window showing the Mods page with the mod list and toolbar](main-window-overview.png)
 
@@ -13,7 +13,7 @@ The app keeps your mods in their own managed folder, separate from your Elden Ri
 - **Tools** management for companion executables that ship alongside some mods (randomizers, config utilities, etc.)
 - One-click **launching**, both modded (via me3) and vanilla (via Steam)
 
-## Documentation
+# Documentation
 
 - [Installation](Installation) — requirements, downloading, first-launch setup
 - [Getting Started](Getting-Started) — a tour of the app and your first mod install
@@ -26,12 +26,12 @@ The app keeps your mods in their own managed folder, separate from your Elden Ri
 - [Troubleshooting](Troubleshooting) — common issues and fixes
 - [Linux Support](Linux-Support) — running Windows-only tools via Proton, the Proton launch verb, and other Linux-specific notes
 
-## Requirements
+# Requirements
 
 - The **Steam** version of Elden Ring (the only officially supported platform)
 - Windows or Linux — macOS is not currently supported
 - Nothing else to install — the me3 mod loader is bundled with the app
 
-## Getting Help
+# Getting Help
 
 Found a bug or have a question? Open an issue on [GitHub Issues](https://github.com/Mkeefeus/Elden-Mod-Manager/issues).

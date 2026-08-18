@@ -1,5 +1,3 @@
-# Profiles
-
 A **profile** is a saved combination of:
 
 - Which installed mods are enabled, and in what load order
@@ -9,22 +7,22 @@ Only one profile is active at a time — that's what "Launch Game" and the Home 
 
 ![Screenshot: the profile selector on the Mods page toolbar](profile-selector.png)
 
-## Switching Profiles
+# Switching Profiles
 
 Use the dropdown in the Mods page toolbar to switch the active profile. The mod list's Enabled checkboxes and Load Order update to reflect whichever profile is now active.
 
-## Creating a Profile
+# Creating a Profile
 
-Click the **+** icon next to the profile dropdown, give it a name, and it becomes the active profile immediately. It starts with no mods enabled, but inherits four of the previous profile's launch settings as a starting point: Custom Save File Name, Start Online, Disable Arxan, and Skip Memory Patch. The Linux-only [Override Proton Verb](Linux-Support#the-proton-launch-verb) setting does *not* carry over — it always starts off on a new profile.
+Click the **+** icon next to the profile dropdown, give it a name, and it becomes the active profile immediately. It starts with no mods enabled, but inherits four of the previous profile's launch settings as a starting point: Custom Save File Name, Start Online, Disable Arxan, and Skip Memory Patch. The Linux-only [Override Proton Verb](Linux-Support#the-proton-launch-verb) setting does _not_ carry over — it always starts off on a new profile.
 
-## Deleting a Profile
+# Deleting a Profile
 
 Click the trash icon to delete the currently active profile (after confirming). A couple of rules:
 
 - The **Default** profile can never be deleted.
 - You can't delete the last remaining profile.
 
-## Profile-Specific Settings
+# Profile-Specific Settings
 
 Expand **Show Advanced** in the Mods page toolbar to see per-profile launch settings:
 
@@ -32,15 +30,15 @@ Expand **Show Advanced** in the Mods page toolbar to see per-profile launch sett
 - **Start Online** — launch in online mode (off by default — leave this off unless you know what you're doing, since some mods can trigger anti-cheat while online)
 - **Disable Arxan** — neutralize Arxan/GuardIT code protection (off by default; some mods/tools require this)
 - **Skip Memory Patch** — don't increase the game's memory limits; may affect stability (off by default)
-- **Override Proton Verb** *(Linux only)* — use `proton run` instead of `proton waitforexitandrun`, needed when you want to run another app alongside the game (see [Linux Support](Linux-Support#the-proton-launch-verb) for details)
+- **Override Proton Verb** _(Linux only)_ — use `proton run` instead of `proton waitforexitandrun`, needed when you want to run another app alongside the game (see [Linux Support](Linux-Support#the-proton-launch-verb) for details)
 
-## Exporting a Profile
+# Exporting a Profile
 
 Click the export icon next to the profile dropdown to save the active profile to a `.json` file — its mod list, load order rules, and launch settings (Custom Save File Name, Start Online, Disable Arxan, and Skip Memory Patch). Useful for sharing a modlist with someone else or backing one up.
 
 > Note: the Linux-only [Override Proton Verb](Linux-Support#the-proton-launch-verb) setting is not included in profile export/import — set it again by hand after importing, if you need it.
 
-## Importing a Profile
+# Importing a Profile
 
 ![Screenshot: the Import Profile modal showing mod match statuses](import-profile-modal.png)
 

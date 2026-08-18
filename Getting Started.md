@@ -1,6 +1,4 @@
-# Getting Started
-
-## The Main Window
+# The Main Window
 
 The main window has:
 
@@ -8,7 +6,7 @@ The main window has:
 - A **footer** with links to the project's GitHub and support page, plus an update notice when a new version is out
 - A **menu bar** at the very top of the window — see [The Menu Bar](#the-menu-bar) below
 
-## The Menu Bar
+# The Menu Bar
 
 - **File** — Quit
 - **View** — Reload, Force Reload, and Toggle Developer Tools
@@ -16,7 +14,7 @@ The main window has:
 - **Tools** — Add Elden Mod Manager desktop shortcut (see [Installation](Installation#desktop-shortcut))
 - **Help** — Bug Report and Releases (both open the project's GitHub page), and Collect Logs — see [Troubleshooting](Troubleshooting) if something goes wrong
 
-## Home Page
+# Home Page
 
 ![Screenshot: Home page showing Quick Actions and the news feed](home-quick-actions.png)
 
@@ -27,7 +25,7 @@ The Home page has two **Quick Actions**:
 
 Below that is a **Recent News** feed pulled from the Elden Mod Manager blog.
 
-## Your First Mod
+# Your First Mod
 
 A quick end-to-end walkthrough:
 
