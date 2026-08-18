@@ -4,7 +4,7 @@
 me3 ships bundled inside the app — this usually means the install is damaged or incomplete. Try reinstalling Elden Mod Manager from the latest [release](https://github.com/Mkeefeus/Elden-Mod-Manager/releases).
 
 **A Nexus download never shows up**
-Make sure you clicked **Manual Download** on the Nexus mod page, not "Vortex" or "Mod Manager Download." The app can't handle `nxm://` links — see [Get Mods & Nexus Integration](get-mods-and-nexus.md#nexus-mods-tab).
+Make sure you clicked **Manual Download** on the Nexus mod page, not "Vortex" or "Mod Manager Download." The app can't handle `nxm://` links — see [Get Mods & Nexus Integration](Get-Mods-&-Nexus-Integration#nexus-mods-tab).
 
 **Can't change the Mods/Tools folder**
 The destination folder must be empty before you can move your mods/tools there. Pick an empty folder, or empty out the target folder first.
@@ -22,10 +22,10 @@ This option only appears for **Native** (DLL) mods, and it's only clickable once
 It only appears when the mod's installed folder actually contains `.ini` files.
 
 **An imported profile shows mods as "Not Installed"**
-See [Importing a Profile](profiles.md#importing-a-profile) — either match them to an already-installed mod, or use the **Get Mods** shortcut in the import modal to install them before completing the import. You can also complete the import anyway; unmatched mods just won't be included.
+See [Importing a Profile](Profiles#importing-a-profile) — either match them to an already-installed mod, or use the **Get Mods** shortcut in the import modal to install them before completing the import. You can also complete the import anyway; unmatched mods just won't be included.
 
 **A Windows tool (.exe) won't launch on Linux**
-This usually means Elden Ring's Proton prefix, or a matching Proton build, couldn't be found. See [Linux Support](linux.md#running-windows-only-tools) for what's required.
+This usually means Elden Ring's Proton prefix, or a matching Proton build, couldn't be found. See [Linux Support](Linux-Support#running-windows-only-tools) for what's required.
 
 **Where are the logs?**
 Easiest way: open the menu bar and go to **Help → Collect Logs**. This zips your logs, `config.json`, and a listing of your Elden Ring install's files into `emm-logs.zip` on your Desktop — attach that when reporting a bug.

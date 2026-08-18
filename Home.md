@@ -1,6 +1,6 @@
 # Elden Mod Manager
 
-![Screenshot: main application window showing the Mods page with the mod list and toolbar](screenshots/main-window-overview.png)
+![Screenshot: main application window showing the Mods page with the mod list and toolbar](main-window-overview.png)
 
 Elden Mod Manager is a desktop app for managing mods for **Elden Ring**. It runs on top of [me3](https://github.com/garyttiereny/me3), the mod-loading tool that actually injects mods into the game at launch.
 
@@ -15,16 +15,16 @@ The app keeps your mods in their own managed folder, separate from your Elden Ri
 
 ## Documentation
 
-- [Installation](installation.md) — requirements, downloading, first-launch setup
-- [Getting Started](getting-started.md) — a tour of the app and your first mod install
-- [Managing Mods](managing-mods.md) — the mod list, enabling/disabling, editing, load order
-- [Get Mods & Nexus Integration](get-mods-and-nexus.md) — browsing Nexus, installing from archives/folders
-- [Profiles](profiles.md) — creating, switching, exporting, and importing profiles
-- [Tools](tools.md) — managing companion executables
-- [Launching the Game](launching-the-game.md) — modded vs. vanilla, launch options
-- [Settings & Backup](settings-and-backup.md) — folder paths, launcher settings, exporting/importing app settings
-- [Troubleshooting](troubleshooting.md) — common issues and fixes
-- [Linux Support](linux.md) — running Windows-only tools via Proton, the Proton launch verb, and other Linux-specific notes
+- [Installation](Installation) — requirements, downloading, first-launch setup
+- [Getting Started](Getting-Started) — a tour of the app and your first mod install
+- [Managing Mods](Managing-Mods) — the mod list, enabling/disabling, editing, load order
+- [Get Mods & Nexus Integration](Get-Mods-&-Nexus-Integration) — browsing Nexus, installing from archives/folders
+- [Profiles](Profiles) — creating, switching, exporting, and importing profiles
+- [Tools](Tools) — managing companion executables
+- [Launching the Game](Launching-the-Game) — modded vs. vanilla, launch options
+- [Settings & Backup](Settings-&-Backup) — folder paths, launcher settings, exporting/importing app settings
+- [Troubleshooting](Troubleshooting) — common issues and fixes
+- [Linux Support](Linux-Support) — running Windows-only tools via Proton, the Proton launch verb, and other Linux-specific notes
 
 ## Requirements
 

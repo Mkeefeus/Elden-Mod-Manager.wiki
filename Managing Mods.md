@@ -2,18 +2,18 @@
 
 ## The Mods Page
 
-![Screenshot: Mods page showing the mod table and bottom toolbar](screenshots/main-window-overview.png)
+![Screenshot: Mods page showing the mod table and bottom toolbar](main-window-overview.png)
 
 The Mods page lists every mod you've installed, with columns for:
 
-- **Enabled** — a checkbox controlling whether the mod is part of your *currently active* [profile](profiles.md)
+- **Enabled** — a checkbox controlling whether the mod is part of your *currently active* [profile](Profiles)
 - **Mod name**
 - **Version**
 - **Install Date**
 - **Mod Type** — see [Native vs. Package mods](#native-vs-package-mods) below
 - **More** — a per-mod actions menu
 
-Below the table is the toolbar: **Get Mods**, **Load Order**, the profile selector, **Launch Game**, and an **Advanced Settings** section (see [Launching the Game](launching-the-game.md)).
+Below the table is the toolbar: **Get Mods**, **Load Order**, the profile selector, **Launch Game**, and an **Advanced Settings** section (see [Launching the Game](Launching-the-Game)).
 
 ### Installed vs. Enabled
 
@@ -28,7 +28,7 @@ The Mod Type column tells you which kind each installed mod is; this also affect
 
 ## Mod Actions Menu
 
-![Screenshot: the "More" actions menu open for a mod](screenshots/mod-actions-menu.png)
+![Screenshot: the "More" actions menu open for a mod](mod-actions-menu.png)
 
 Click **More** (3 vertical dots) on a mod's row to see:
 
@@ -40,13 +40,13 @@ Click **More** (3 vertical dots) on a mod's row to see:
   > **Important:** Only change these if a mod's own instructions tell you to, or you know what you are doing!
 
 - **Edit INI Files** *(only shown if the mod ships `.ini` files)* — opens an in-app text editor, one tab per file, with **Save** / **Save All**
-- **Open Tool** *(only shown if a companion tool is linked to this mod)* — launches the linked executable; see [Tools](tools.md)
+- **Open Tool** *(only shown if a companion tool is linked to this mod)* — launches the linked executable; see [Tools](Tools)
 - **Open Folder** — opens the mod's install folder in your file manager
 - **Delete Mod** — removes the mod's files from disk and removes it from every profile's enabled list and load-order rules. **This cannot be undone.**
 
 ## Load Order
 
-![Screenshot: the Load Order modal with a mod's advanced dependency panel expanded](screenshots/load-order-modal.png)
+![Screenshot: the Load Order modal with a mod's advanced dependency panel expanded](load-order-modal.png)
 
 Click **Load Order** to open the load order editor. It only lists mods that are currently **enabled** in the active profile, split into two independent groups:
 

@@ -3,7 +3,7 @@
 ## Requirements
 
 - The **Steam** version of Elden Ring. Other storefront versions are not supported.
-- **Windows** or **Linux**. macOS is not currently supported. (Linux has a few behavior differences — see [Linux Support](linux.md).)
+- **Windows** or **Linux**. macOS is not currently supported. (Linux has a few behavior differences — see [Linux Support](Linux-Support).)
 - No separate install of the [me3](https://github.com/garyttiereny/me3) mod loader is needed — it's bundled with every release.
 
 ## Downloading
@@ -27,14 +27,14 @@ Go to the [Releases](https://github.com/Mkeefeus/Elden-Mod-Manager/releases) pag
 
 The first time you open the app, you'll be prompted to choose where your **mods folder** should live:
 
-![Screenshot: the "Select Mods Folder" prompt shown on first launch](screenshots/mods-folder-prompt.png)
+![Screenshot: the "Select Mods Folder" prompt shown on first launch](mods-folder-prompt.png)
 
 - **Browse** — pick a custom folder anywhere on disk.
 - **Default** — use the app's default data folder (under your OS's application data directory, e.g. `.../elden-mod-manager/mods`).
 
 This folder is where the app stores installed mod files. It's kept separate from your actual Elden Ring installation, so nothing is modified in place — me3 loads mods from here at launch.
 
-You can change this location later from the [Settings page](settings-and-backup.md).
+You can change this location later from the [Settings page](Settings-&-Backup).
 
 ## Desktop Shortcut
 
@@ -47,4 +47,4 @@ Neither the installer nor the portable build creates a desktop shortcut for you 
 
 On any platform, a button also appears in the footer of the main window when a newer release is available — click it to open the release notes.
 
-![Screenshot: footer showing the "vX.Y.Z available" update button](screenshots/update-available-footer.png)
+![Screenshot: footer showing the "vX.Y.Z available" update button](update-available-footer.png)
