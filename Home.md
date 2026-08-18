@@ -1,4 +1,4 @@
-## Elden Mod Manager
+# Elden Mod Manager
 
 ![Screenshot: main application window showing the Mods page with the mod list and toolbar](main-window-overview.png)
 
