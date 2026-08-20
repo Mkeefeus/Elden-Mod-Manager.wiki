@@ -30,6 +30,7 @@ The Mod Type column tells you which kind each installed mod is; this also affect
 
 Click **More** (3 vertical dots) on a mod's row to see:
 
+- **Edit Mod** — change its name or version (this moves its install folder on disk to match and updates any linked tool automatically); also lets you turn "Is Native (has DLL)?" and "Has tool?" on or off and pick the correct DLL file / executable
 - **Edit Profile Settings** _(Native mods only, requires the mod to be enabled)_ — advanced DLL loading hooks:
     - **Load early** — load this DLL before the game has fully initialized
     - **Finalizer** — a symbol name called when the DLL is queued for unload
