@@ -19,4 +19,4 @@ These live under **Show Advanced** on the Mods page and apply only to the active
 
 # Global Launcher Settings
 
-These live on the [Settings page](Settings-&-Backup#launcher-settings) and apply no matter which profile is active — see there for the full list (Disable Boot Boost, Show Intro Logos, Skip Steam Init).
+These live on the [Settings page](Settings-&-Backup#launcher-settings) and apply no matter which profile is active — see there for the full list (Disable Boot Boost, Show Intro Logos, Skip Steam Init, Override Elden Ring Executable).
