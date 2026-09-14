@@ -15,8 +15,4 @@ Launches unmodded Elden Ring directly through Steam — no mods, no me3. Trigger
 
 # Per-Profile Launch Settings
 
-These live under **Show Advanced** on the Mods page and apply only to the active profile — see [Profiles](Profiles#profile-specific-settings) for the full list (custom save file, Start Online, Disable Arxan, Skip Memory Patch, and the Linux-only [Proton verb override](Linux-Support#the-proton-launch-verb)).
-
-# Global Launcher Settings
-
-These live on the [Settings page](Settings-&-Backup#launcher-settings) and apply no matter which profile is active — see there for the full list (Disable Boot Boost, Show Intro Logos, Skip Steam Init, Override Elden Ring Executable).
+Every launch setting is scoped to the active profile — switch profiles and these switch with them. They all live under **Show Advanced** on the Mods page, in two columns: custom save file, Start Online, Disable Arxan, Skip Memory Patch, and the Linux-only [Proton verb override](Linux-Support#the-proton-launch-verb) on the left; Disable Boot Boost, Show Intro Logos, Skip Steam Init, and Override Elden Ring Executable on the right. See [Profiles](Profiles#profile-specific-settings) for the full list.
