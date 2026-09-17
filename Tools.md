@@ -14,8 +14,9 @@ When you [add a mod](Get-Mods-&-Nexus-Integration#configure-mod) via Get Mods an
 
 On the Tools page, click **Add Tool**, then choose:
 
-- **From File** — pick the executable directly. You can optionally copy it into the app's managed tools folder (and delete the original afterward).
-- **From Archive** — pick an archive; it's extracted, then you pick the executable from inside it.
+- **From File** — pick the executable directly. You can optionally copy just that file into the app's managed tools folder (and delete the original file afterward).
+- **From Archive** — pick an archive; it's extracted, then you pick the executable from inside it. The whole extracted contents are copied into the tools folder.
+- **From Folder** — pick a folder that already contains the tool, then pick its executable inside it. You can optionally copy the whole folder into the app's managed tools folder (and delete the original folder afterward).
 
 Fill in a **Name** and **Version** (a tool with the same name and version combination can't be added twice).
 
