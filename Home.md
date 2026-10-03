@@ -17,7 +17,7 @@ The app keeps your mods in their own managed folder, separate from your Elden Ri
 
 - [Installation](Installation) — requirements, downloading, first-launch setup
 - [Getting Started](Getting-Started) — a tour of the app and your first mod install
-- [Managing Mods](Managing-Mods) — the mod list, enabling/disabling, editing, load order
+- [Managing Mods](Managing-Mods) — the mod list, enabling/disabling, editing, load order, updates
 - [Get Mods & Nexus Integration](Get-Mods-&-Nexus-Integration) — browsing Nexus, installing from archives/folders
 - [Profiles](Profiles) — creating, switching, exporting, and importing profiles
 - [Tools](Tools) — managing companion executables

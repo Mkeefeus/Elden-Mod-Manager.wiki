@@ -17,6 +17,14 @@ Below the table is the toolbar: **Get Mods**, **Load Order**, the profile select
 
 Installing a mod adds it to your library — it doesn't automatically appear in the game. **Enabling** a mod (via its checkbox) adds it to the currently active profile's load order. Different profiles can have different mods enabled from the same shared library, so you can keep a large mod collection installed and only turn on what a given profile needs.
 
+## Mod Updates
+
+When a mod has been installed from Nexus Mods, the app will check for updates automatically when it starts. If any update is available, an **Update Available** badge will appear on the mod's row. Click it to go to the mod's page on Nexus Mods, where you can download and install the latest version.
+
+If you'd rather not check for updates, turn off **Check for Mod Updates on Startup** in [Settings](Settings-&-Backup#general).
+
+![Screenshot: a mod row with an "Update Available" badge](update-available-badge.png)
+
 # Native vs. Package Mods
 
 - **Native** mods ship a `.dll` file that hooks directly into the game. (Example: Seamless Co-op)

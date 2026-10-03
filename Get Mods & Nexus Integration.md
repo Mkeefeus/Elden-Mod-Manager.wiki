@@ -8,6 +8,8 @@ This is an embedded browser that links directly to the Nexus Mods Elden Ring sec
 
 > **Important:** Use the **Manual Download** button on a mod's Nexus page. The "Vortex" and "Mod Manager Download" buttons (`nxm://` links) are **not** supported.
 
+> **Updating Mods from Nexus:** When a mod installed from Nexus has an update, an **Update Available** badge will appear on its row in the Mods page. Clicking it opens the mod's Nexus page in the embedded browser, where you can download and install the latest version.
+
 # Add from Archive
 
 Browse to a mod archive already on your disk (`.zip`, `.7z`, `.rar`, `.tar`, `.gz`, `.bz2`). It's extracted and handed off to the Configure Mod form.
@@ -28,6 +30,7 @@ However the mod got here, you'll land on the same form before it's added to your
 - **Is Native (has DLL)?** — check this for DLL-hook mods. The app tries to auto-detect the `.dll` if there's exactly one in the folder. Also exposes **Load early** and, under "Show advanced settings," the same **Finalizer**/**Initializer** fields described in [Managing Mods](Managing-Mods#mod-actions-menu)
 - **Has tool?** — check this if the mod includes a companion executable (randomizer, config utility, etc.). This registers a [Tool](Tools) linked to the mod, which you can later launch from the mod's actions menu
 - **Delete source after import?** — removes the original archive/folder once the mod is copied into your managed mods folder (checked by default for Nexus downloads)
+- **Delete previous version?** — if the download was referred from the **Update Available** badge, this option is available and checked by default. It will delete the previous version of the mod if it exists in your library, and sync the previous version's enabled state to this mod across all profiles.
 
 Click **Add Mod** to finish. If a mod with the same name and version is already installed, you'll be asked to change one of them first.
 

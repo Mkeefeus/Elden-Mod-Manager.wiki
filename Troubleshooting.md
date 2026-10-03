@@ -34,3 +34,13 @@ You can also get to the raw log file directly: it's named `EMM.log` in your OS's
 
 **Still stuck?**
 Open an issue on [GitHub Issues](https://github.com/Mkeefeus/Elden-Mod-Manager/issues) (or use **Help → Bug Report** in the menu bar) with details about your setup and, if relevant, the logs from Collect Logs above.
+
+**A mod has an update on Nexus but the "Update Available" badge doesn't show up**
+There could be a number of reasons for this:
+
+- **Check for Mod Updates on Startup** is turned off in [Settings](Settings-&-Backup#general).
+- The mod wasn't linked to Nexus (it was added from a local archive or folder).
+- The installed file couldn't be matched on Nexus because the author deleted it.
+- The newer file is a different optional file.
+- You already have the newest version installed.
+- The app couldn't reach Nexus when it started.

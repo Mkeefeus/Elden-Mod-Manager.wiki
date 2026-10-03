@@ -3,7 +3,7 @@
 The main window has:
 
 - A **navigation sidebar** with five pages: **Home**, **Mods**, **Tools**, **Settings**, and **About**
-- A **footer** with links to the project's GitHub and support page, plus an update notice when a new version is out
+- A **footer** with links to the project's GitHub and support page, plus an update notice when a new version is out (can be turned off in [Settings](Settings-&-Backup#general))
 - A **menu bar** at the very top of the window — see [The Menu Bar](#the-menu-bar) below
 
 # The Menu Bar
